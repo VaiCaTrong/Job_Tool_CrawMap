@@ -1,0 +1,26 @@
+========================================
+   SGT CRAWLMAP - HƯỚNG DẪN SỬ DỤNG
+========================================
+
+🚀 CÁCH CHẠY CHƯƠNG TRÌNH:
+1. Chạy "setup.bat" lần đầu tiên (cài đặt môi trường)
+2. Chạy "start.bat" để khởi động ứng dụng
+
+📦 TẠO FILE ZIP:
+- Chạy "create_zip.bat" để tạo file SGT.zip tối ưu
+
+📱 GỬI QUA ZALO:
+- Nếu file quá lớn cho Zalo (>50MB), hãy thử:
+  1. Google Drive
+  2. Email
+  3. WeTransfer
+  4. Telegram
+
+🔧 KHI GẶP LỖI:
+1. Chạy lại setup.bat
+2. Khởi động lại máy tính
+3. Kiểm tra Python đã cài đúng chưa
+
+📞 HỖ TRỢ:
+- Đọc file README.md để biết thêm chi tiết
+- Kiểm tra SETUP_GOOGLE_SHEETS.md để cấu hình Google Sheets

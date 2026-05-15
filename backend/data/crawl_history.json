@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2026-04-20T08:55:47.884648",
+    "date": "20/04/2026 08:55:47",
+    "total_places": 4,
+    "categories_count": 1,
+    "categories_text": "កសិដ្ឋានចិញ្ចឹមមាន់",
+    "locations_count": 2,
+    "locations_text": "Kampong Thom, Kampot",
+    "duration": "0:01:28",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-16T14:13:25.585493",
+    "date": "16/04/2026 14:13:25",
+    "total_places": 4,
+    "categories_count": 1,
+    "categories_text": "កសិដ្ឋានចិញ្ចឹមមាន់",
+    "locations_count": 3,
+    "locations_text": "Battambang, Kampong Cham, Kampong Chhnang",
+    "duration": "0:01:24",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-16T14:08:12.613832",
+    "date": "16/04/2026 14:08:12",
+    "total_places": 4,
+    "categories_count": 1,
+    "categories_text": "កសិដ្ឋានចិញ្ចឹមមាន់",
+    "locations_count": 1,
+    "locations_text": "Bangkok",
+    "duration": "0:01:19",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-16T14:05:58.162263",
+    "date": "16/04/2026 14:05:58",
+    "total_places": 3,
+    "categories_count": 52,
+    "categories_text": "Quán cafe, Nhà hàng, Quán nhậu... (+49)",
+    "locations_count": 1,
+    "locations_text": "Bangkok",
+    "duration": "0:01:09",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-16T13:40:11.779953",
+    "date": "16/04/2026 13:40:11",
+    "total_places": 2,
+    "categories_count": 1,
+    "categories_text": "កសិដ្ឋានចិញ្ចឹមមាន់",
+    "locations_count": 1,
+    "locations_text": "Battambang",
+    "duration": "0:00:51",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-09T16:40:12.594169",
+    "date": "09/04/2026 16:40:12",
+    "total_places": 14,
+    "categories_count": 3,
+    "categories_text": "Cửa hàng bán Yến, Nơi cung cấp Yến, Nơi xử lý, lọc Yến",
+    "locations_count": 1,
+    "locations_text": "Hồ Chí Minh",
+    "duration": "0:04:19",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-09T16:28:46.829087",
+    "date": "09/04/2026 16:28:46",
+    "total_places": 15,
+    "categories_count": 3,
+    "categories_text": "Cửa hàng bán Yến, Nơi cung cấp Yến, Nơi xử lý, lọc Yến",
+    "locations_count": 1,
+    "locations_text": "Hồ Chí Minh",
+    "duration": "0:04:26",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-08T11:29:50.235044",
+    "date": "08/04/2026 11:29:50",
+    "total_places": 11,
+    "categories_count": 1,
+    "categories_text": "Cửa hàng bán Yến",
+    "locations_count": 1,
+    "locations_text": "Hồ Chí Minh",
+    "duration": "0:03:46",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-08T11:16:59.375842",
+    "date": "08/04/2026 11:16:59",
+    "total_places": 10,
+    "categories_count": 2,
+    "categories_text": "Cửa hàng bán Yến, Nơi xử lý, lọc Yến",
+    "locations_count": 1,
+    "locations_text": "Hồ Chí Minh",
+    "duration": "0:02:56",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-04-08T10:51:23.684915",
+    "date": "08/04/2026 10:51:23",
+    "total_places": 4,
+    "categories_count": 1,
+    "categories_text": "Nơi cung cấp Yến",
+    "locations_count": 1,
+    "locations_text": "Hồ Chí Minh",
+    "duration": "0:01:13",
+    "status": "success"
+  }
+]

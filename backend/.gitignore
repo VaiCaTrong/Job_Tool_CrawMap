@@ -1,0 +1,78 @@
+# Google API Credentials
+credentials.json
+
+# Sheet Config (contains sensitive URLs)
+data/sheet_config.json
+
+# Edge Crawler Profile (tao tu dong)
+edge_crawler_profile/
+
+# Crawl data files (temp, stopped, paused)
+data/temp_*.json
+data/stopped_*.json
+data/paused_*.json
+data/test_*.json
+data/sample_*.json
+data/real_*.json
+data/complete_*.json
+data/full_*.json
+data/quan_*.json
+
+# Allow config files in data/
+!data/categories.json
+!data/locations.json
+!data/crawl_history.json
+!data/keyword_translations.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Test data
+test_*.json
+*_results_*.json
